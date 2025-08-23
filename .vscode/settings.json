@@ -28,8 +28,8 @@
   "typescript.suggest.autoImports": true,
   "typescript.updateImportsOnFileMove.enabled": "always",
   "json.schemas": [],
-"typescript.preferences.includePackageJsonAutoImports": "auto",
-"typescript.tsdk": "node_modules\\typescript\\lib",
+  "typescript.preferences.includePackageJsonAutoImports": "auto",
+  "typescript.tsdk": "node_modules/typescript/lib",
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
